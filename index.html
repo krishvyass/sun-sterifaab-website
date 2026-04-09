@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sun Sterifaab Pvt. Ltd. — Manufacturer of precision sterilization and infection control equipment. Autoclaves, ETO Sterilizers, Washer Disinfectors, Biomedical Waste Sterilizers & Ultrasonic Cleaners. Serving 120+ cities across India." />
+  <meta name="keywords" content="autoclave, ETO sterilizer, washer disinfector, biomedical waste sterilizer, ultrasonic cleaner, sterilization equipment, infection control, Ahmedabad, India" />
+  <title>Sun Sterifaab Pvt. Ltd. | Precision Sterilization Equipment Manufacturer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+  <!-- CURSOR GLOW (desktop only) -->
+  <div id="cursorGlow" class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- ═══════ NAVBAR ═══════ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="Sun Sterifaab Home">
+        <img src="Logo/Primary%20Png%20(Transparent)/Sun_Sterifaab_Primary%20Logo_Pvt%20Ltd-02.png" alt="Sun Sterifaab Pvt. Ltd." class="nav-logo-img">
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#products" class="nav-link">Products</a>
+        <a href="#industries" class="nav-link">Industries</a>
+        <a href="#why-us" class="nav-link">Why Us</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#testimonials" class="nav-link">Clients</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <a href="#quote" class="btn btn-primary nav-cta" id="nav-quote-btn">Request a Quote</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ═══════ MOBILE DRAWER ═══════ -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="drawer-header">
+      <a href="#home" class="drawer-logo-link" aria-label="Sun Sterifaab Home">
+        <img src="Logo/Sun_Sterifaab_Secondary%20Logo-01.png" alt="Sun Sterifaab" class="drawer-logo-img">
+      </a>
+      <button class="drawer-close" id="drawerClose" aria-label="Close menu">✕</button>
+    </div>
+    <nav class="drawer-nav" aria-label="Main navigation">
+      <a href="#products" class="drawer-link">Products</a>
+      <a href="#industries" class="drawer-link">Industries</a>
+      <a href="#why-us" class="drawer-link">Why Us</a>
+      <a href="#certifications" class="drawer-link">Certifications</a>
+      <a href="#testimonials" class="drawer-link">Clients</a>
+      <a href="#contact" class="drawer-link">Contact</a>
+    </nav>
+    <a href="#quote" class="btn btn-primary drawer-cta">Request a Quote</a>
+  </aside>
+
+  <!-- ═══════ HERO — Full Bleed with BG Image ═══════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg-img" aria-hidden="true"></div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <!-- Slide content (structure supports future multi-slide) -->
+    <div class="hero-slides">
+      <div class="hero-slide active">
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <div class="hero-badge">
+              <span class="badge-dot"></span>
+              Trusted Since 1998 · ISO 9001:2015 Certified
+            </div>
+            <h1 class="hero-title">Trusted Sterilization<br>Solutions in India</h1>
+            <p class="hero-sub">Unwavering Reliability — FDA · ISO · ASME · CE certified manufacturer serving 120+ cities across India and globally.</p>
+            <div class="hero-actions">
+              <a href="#why-us" class="btn btn-hero-primary btn-lg" id="explore-products-btn">Learn More →</a>
+              <a href="#products" class="btn btn-hero-outline btn-lg" id="hero-quote-btn">See Products</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-slide">
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <div class="hero-badge">
+              <span class="badge-dot"></span>
+              120+ Cities · 15+ Countries
+            </div>
+            <h1 class="hero-title">Precision Sterilization.<br>Engineered for Trust.</h1>
+            <p class="hero-sub">From hospital autoclaves to biomedical waste treatment — built to FDA, ASME, CE and ISO standards.</p>
+            <div class="hero-actions">
+              <a href="#quote" class="btn btn-hero-primary btn-lg" id="get-quote-btn">Get a Quote →</a>
+              <a href="#certifications" class="btn btn-hero-outline btn-lg" id="view-certs-btn">Our Certifications</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide arrows -->
+    <button class="hero-arrow hero-arrow-prev" id="heroPrev" aria-label="Previous slide">&#8249;</button>
+    <button class="hero-arrow hero-arrow-next" id="heroNext" aria-label="Next slide">&#8250;</button>
+
+    <!-- Slide dots -->
+    <div class="hero-dots" id="heroDots">
+      <button class="hero-dot active" aria-label="Slide 1"></button>
+      <button class="hero-dot" aria-label="Slide 2"></button>
+    </div>
+
+    <!-- Scroll hint -->
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- ═══════ STATS BAR ═══════ -->
+  <section class="stats-bar" id="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-icon">🏭</div>
+          <div class="stat-number" data-target="25">0</div>
+          <div class="stat-label">Years of Excellence</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon">🏥</div>
+          <div class="stat-number" data-target="5000">0</div>
+          <div class="stat-label">Installations</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon">🌍</div>
+          <div class="stat-number" data-target="120">0</div>
+          <div class="stat-label">Cities Served</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon">🔬</div>
+          <div class="stat-number" data-target="25">0</div>
+          <div class="stat-label">Product Models</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon">🌐</div>
+          <div class="stat-number" data-target="15">0</div>
+          <div class="stat-label">Countries Exported</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon">⭐</div>
+          <div class="stat-number" data-target="98">0</div>
+          <div class="stat-label">% Client Satisfaction</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ CLIENT LOGOS MARQUEE ═══════ -->
+  <section class="clients-bar" id="clients">
+    <div class="container">
+      <p class="clients-label">Trusted by Leading Institutions Across India</p>
+    </div>
+    <div class="clients-marquee-wrap">
+      <div class="clients-marquee" id="clientsMarquee">
+        <!-- Set 1 -->
+        <div class="client-logo-item"><span class="client-name">Apollo Hospitals</span></div>
+        <div class="client-logo-item"><span class="client-name">Zydus Lifesciences</span></div>
+        <div class="client-logo-item"><span class="client-name">Fortis Healthcare</span></div>
+        <div class="client-logo-item"><span class="client-name">AIIMS New Delhi</span></div>
+        <div class="client-logo-item"><span class="client-name">Cipla Ltd.</span></div>
+        <div class="client-logo-item"><span class="client-name">Max Healthcare</span></div>
+        <div class="client-logo-item"><span class="client-name">Narayana Health</span></div>
+        <div class="client-logo-item"><span class="client-name">Sun Pharma</span></div>
+        <div class="client-logo-item"><span class="client-name">Wockhardt Hospitals</span></div>
+        <div class="client-logo-item"><span class="client-name">Medanta</span></div>
+        <div class="client-logo-item"><span class="client-name">Torrent Pharma</span></div>
+        <div class="client-logo-item"><span class="client-name">ESIC Hospitals</span></div>
+        <!-- Set 2 (duplicate for seamless loop) -->
+        <div class="client-logo-item" aria-hidden="true"><span class="client-name">Apollo Hospitals</span></div>
+        <div class="client-logo-item" aria-hidden="true"><span class="client-name">Zydus Lifesciences</span></div>
+        <div class="client-logo-item" aria-hidden="true"><span class="client-name">Fortis Healthcare</span></div>
+        <div class="client-logo-item" aria-hidden="true"><span class="client-name">AIIMS New Delhi</span></div>
+        <div class="client-logo-item" aria-hidden="true"><span class="client-name">Cipla Ltd.</span></div>
+        <div class="client-logo-item" aria-hidden="true"><span class="client-name">Max Healthcare</span></div>
+        <div class="client-logo-item" aria-hidden="true"><span class="client-name">Narayana Health</span></div>
+        <div class="client-logo-item" aria-hidden="true"><span class="client-name">Sun Pharma</span></div>
+        <div class="client-logo-item" aria-hidden="true"><span class="client-name">Wockhardt Hospitals</span></div>
+        <div class="client-logo-item" aria-hidden="true"><span class="client-name">Medanta</span></div>
+        <div class="client-logo-item" aria-hidden="true"><span class="client-name">Torrent Pharma</span></div>
+        <div class="client-logo-item" aria-hidden="true"><span class="client-name">ESIC Hospitals</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ PRODUCT CATEGORIES ═══════ -->
+  <section class="products section-pad" id="products">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Products</span>
+        <h2 class="section-title">Complete Sterilization Solutions</h2>
+        <p class="section-desc">From hospital autoclaves to industrial biomedical waste treatment — precision-engineered for performance and compliance.</p>
+      </div>
+      <div class="products-grid">
+
+        <article class="product-card" id="product-autoclave">
+          <div class="product-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#2E6DA4" stroke-width="1.8"><rect x="2" y="6" width="20" height="12" rx="6" /><line x1="8" y1="6" x2="8" y2="18"/><circle cx="16" cy="12" r="2" fill="#2E6DA4"/><line x1="1" y1="12" x2="3" y2="12"/></svg>
+          </div>
+          <div class="product-card-body">
+            <h3 class="product-name">Autoclaves</h3>
+            <p class="product-desc">Steam sterilization chambers for hospitals, pharma, and labs. Available in horizontal & vertical configurations.</p>
+            <a href="#quote" class="product-link">View Details →</a>
+          </div>
+        </article>
+
+        <article class="product-card" id="product-eto">
+          <div class="product-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#2E6DA4" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><polyline points="9,12 11,14 15,10"/><line x1="12" y1="3" x2="12" y2="6"/><line x1="12" y1="18" x2="12" y2="21"/></svg>
+          </div>
+          <div class="product-card-body">
+            <h3 class="product-name">ETO Sterilizers</h3>
+            <p class="product-desc">Ethylene oxide sterilizers for heat-sensitive medical devices, implants, and disposables.</p>
+            <a href="#quote" class="product-link">View Details →</a>
+          </div>
+        </article>
+
+        <article class="product-card" id="product-washer">
+          <div class="product-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#2E6DA4" stroke-width="1.8"><rect x="2" y="3" width="20" height="18" rx="2"/><circle cx="12" cy="13" r="4"/><circle cx="12" cy="13" r="1.5" fill="#2E6DA4"/><line x1="7" y1="7" x2="9" y2="7"/></svg>
+          </div>
+          <div class="product-card-body">
+            <h3 class="product-name">Washer Disinfectors</h3>
+            <p class="product-desc">Automated cleaning and thermal disinfection of surgical instruments as per EN ISO 15883.</p>
+            <a href="#quote" class="product-link">View Details →</a>
+          </div>
+        </article>
+
+        <article class="product-card" id="product-biomedical">
+          <div class="product-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#2E6DA4" stroke-width="1.8"><path d="M3 6l9-3 9 3v13l-9 3-9-3V6z"/><line x1="12" y1="3" x2="12" y2="22"/><path d="M3 6l9 3 9-3"/></svg>
+          </div>
+          <div class="product-card-body">
+            <h3 class="product-name">Biomedical Waste Sterilizers</h3>
+            <p class="product-desc">CPCB-approved autoclaves for safe treatment of biomedical and hospital waste on-site.</p>
+            <a href="#quote" class="product-link">View Details →</a>
+          </div>
+        </article>
+
+        <article class="product-card" id="product-ultrasonic">
+          <div class="product-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#2E6DA4" stroke-width="1.8"><rect x="3" y="8" width="18" height="11" rx="2"/><path d="M7 8V6a5 5 0 0 1 10 0v2"/><path d="M8 14 Q12 11 16 14" stroke-width="1.5"/></svg>
+          </div>
+          <div class="product-card-body">
+            <h3 class="product-name">Ultrasonic Cleaners</h3>
+            <p class="product-desc">High-frequency ultrasonic cleaning for dental, surgical instruments, labs, and jewelry.</p>
+            <a href="#quote" class="product-link">View Details →</a>
+          </div>
+        </article>
+
+        <article class="product-card" id="product-custom">
+          <div class="product-card-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#2E6DA4" stroke-width="1.8"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <div class="product-card-body">
+            <h3 class="product-name">Custom OEM Solutions</h3>
+            <p class="product-desc">Bespoke sterilization systems engineered to your process, capacity, and compliance requirements.</p>
+            <a href="#quote" class="product-link">View Details →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ INDUSTRIES ═══════ -->
+  <section class="industries section-pad" id="industries">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Industries We Serve</span>
+        <h2 class="section-title">Trusted Across Every Sector</h2>
+      </div>
+      <div class="industries-scroll-wrap">
+        <div class="industries-pills" id="industriesPills">
+          <div class="industry-pill"><span class="pill-icon">🏥</span> Hospitals</div>
+          <div class="industry-pill"><span class="pill-icon">💊</span> Pharmaceuticals</div>
+          <div class="industry-pill"><span class="pill-icon">🔬</span> Research Labs</div>
+          <div class="industry-pill"><span class="pill-icon">🦷</span> Dental Clinics</div>
+          <div class="industry-pill"><span class="pill-icon">🍔</span> Food Processing</div>
+          <div class="industry-pill"><span class="pill-icon">🧬</span> Biotechnology</div>
+          <div class="industry-pill"><span class="pill-icon">🏫</span> Medical Colleges</div>
+          <div class="industry-pill"><span class="pill-icon">🩺</span> Diagnostic Centres</div>
+          <div class="industry-pill"><span class="pill-icon">🌿</span> Ayurveda / AYUSH</div>
+          <div class="industry-pill"><span class="pill-icon">🏗️</span> Defense & Govt.</div>
+        </div>
+        <div class="scroll-fade-right"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ WHY US ═══════ -->
+  <section class="why-us section-pad" id="why-us">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Why Sun Sterifaab</span>
+        <h2 class="section-title">Built on a Foundation of Trust</h2>
+        <p class="section-desc">Three decades of innovation and compliance in sterilization technology.</p>
+      </div>
+      <div class="features-list">
+        <div class="feature-row">
+          <div class="feature-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#00AEEF" stroke-width="2"><path d="M9 12l2 2 4-4"/><path d="M21 12c0 4.97-4.03 9-9 9S3 16.97 3 12 7.03 3 12 3s9 4.03 9 9z"/></svg>
+          </div>
+          <div class="feature-text">
+            <h3 class="feature-title">Multi-Standard Certified</h3>
+            <p class="feature-desc">All products meet FDA, ISO 9001:2015, ASME, CE, and CPCB norms — ensuring full regulatory compliance for our clients.</p>
+          </div>
+        </div>
+        <div class="feature-divider"></div>
+        <div class="feature-row">
+          <div class="feature-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#00AEEF" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M6.3 6.3a8 8 0 0 0 0 11.4M17.7 6.3a8 8 0 0 1 0 11.4"/><path d="M3.5 3.5a12 12 0 0 0 0 17M20.5 3.5a12 12 0 0 1 0 17"/></svg>
+          </div>
+          <div class="feature-text">
+            <h3 class="feature-title">In-House R&D & Manufacturing</h3>
+            <p class="feature-desc">Every unit is designed and manufactured at our Ahmedabad facility — giving us full quality control and faster lead times.</p>
+          </div>
+        </div>
+        <div class="feature-divider"></div>
+        <div class="feature-row">
+          <div class="feature-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#00AEEF" stroke-width="2"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg>
+          </div>
+          <div class="feature-text">
+            <h3 class="feature-title">AMC & After-Sales Support</h3>
+            <p class="feature-desc">Dedicated service teams across India offer Annual Maintenance Contracts, spare parts, and rapid on-site support.</p>
+          </div>
+        </div>
+        <div class="feature-divider"></div>
+        <div class="feature-row">
+          <div class="feature-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#00AEEF" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          </div>
+          <div class="feature-text">
+            <h3 class="feature-title">Custom Engineering</h3>
+            <p class="feature-desc">Non-standard chamber sizes, special materials, and specialized validation packages available for unique applications.</p>
+          </div>
+        </div>
+        <div class="feature-divider"></div>
+        <div class="feature-row">
+          <div class="feature-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#00AEEF" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div class="feature-text">
+            <h3 class="feature-title">Fast Lead Times</h3>
+            <p class="feature-desc">Standard models shipped within 4–6 weeks. Urgent hospital requirements fulfilled on priority with pre-verified performance data.</p>
+          </div>
+        </div>
+        <div class="feature-divider"></div>
+        <div class="feature-row">
+          <div class="feature-icon-wrap">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#00AEEF" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <div class="feature-text">
+            <h3 class="feature-title">3,000+ Happy Clients</h3>
+            <p class="feature-desc">Trusted by leading hospitals, government institutions, pharma majors and research labs across India and 15+ countries.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ FEATURED PRODUCTS SLIDER ═══════ -->
+  <section class="featured section-pad" id="featured">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Featured Equipment</span>
+        <h2 class="section-title">Our Most Popular Models</h2>
+      </div>
+      <div class="slider-outer">
+        <div class="slider-track" id="sliderTrack">
+
+          <div class="slide-card">
+            <div class="slide-img-wrap">
+              <img src="assets/images/hero_autoclave.png" alt="Horizontal Autoclave" loading="lazy" class="slide-img" />
+              <div class="slide-img-overlay"><span>View Details</span></div>
+            </div>
+            <div class="slide-body">
+              <h3 class="slide-name">Horizontal Autoclave</h3>
+              <ul class="slide-specs">
+                <li>Capacity: 50L – 5000L</li>
+                <li>Temperature: Up to 134°C</li>
+                <li>PLC/PID Touch Control</li>
+              </ul>
+              <a href="#quote" class="btn btn-sm btn-primary">Get a Quote</a>
+            </div>
+          </div>
+
+          <div class="slide-card">
+            <div class="slide-img-wrap">
+              <img src="assets/images/eto_sterilizer.png" alt="ETO Sterilizer" loading="lazy" class="slide-img" />
+              <div class="slide-img-overlay"><span>View Details</span></div>
+            </div>
+            <div class="slide-body">
+              <h3 class="slide-name">ETO Sterilizer</h3>
+              <ul class="slide-specs">
+                <li>Capacity: 50L – 2000L</li>
+                <li>100% ETO or Mixture</li>
+                <li>Parametric Release Ready</li>
+              </ul>
+              <a href="#quote" class="btn btn-sm btn-primary">Get a Quote</a>
+            </div>
+          </div>
+
+          <div class="slide-card">
+            <div class="slide-img-wrap">
+              <img src="assets/images/washer_disinfector.png" alt="Washer Disinfector" loading="lazy" class="slide-img" />
+              <div class="slide-img-overlay"><span>View Details</span></div>
+            </div>
+            <div class="slide-body">
+              <h3 class="slide-name">Washer Disinfector</h3>
+              <ul class="slide-specs">
+                <li>EN ISO 15883 Compliant</li>
+                <li>Multiple Wash Programs</li>
+                <li>Data Logging & Printer</li>
+              </ul>
+              <a href="#quote" class="btn btn-sm btn-primary">Get a Quote</a>
+            </div>
+          </div>
+
+          <div class="slide-card">
+            <div class="slide-img-wrap">
+              <img src="assets/images/ultrasonic_cleaner.png" alt="Ultrasonic Cleaner" loading="lazy" class="slide-img" />
+              <div class="slide-img-overlay"><span>View Details</span></div>
+            </div>
+            <div class="slide-body">
+              <h3 class="slide-name">Ultrasonic Cleaner</h3>
+              <ul class="slide-specs">
+                <li>Frequency: 28–40 kHz</li>
+                <li>Capacity: 2L – 100L</li>
+                <li>Digital Timer & Heater</li>
+              </ul>
+              <a href="#quote" class="btn btn-sm btn-primary">Get a Quote</a>
+            </div>
+          </div>
+
+        </div>
+        <div class="slider-dots" id="sliderDots"></div>
+        <button class="slider-btn slider-prev" id="sliderPrev" aria-label="Previous">‹</button>
+        <button class="slider-btn slider-next" id="sliderNext" aria-label="Next">›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ CERTIFICATIONS ═══════ -->
+  <section class="certifications section-pad" id="certifications">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Certifications & Standards</span>
+        <h2 class="section-title">Globally Recognized Compliance</h2>
+      </div>
+      <div class="cert-grid">
+        <div class="cert-card" id="cert-fda">
+          <div class="cert-icon">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><rect x="4" y="4" width="40" height="40" rx="6" fill="#0A1628"/><text x="24" y="32" text-anchor="middle" fill="#00AEEF" font-family="Inter,sans-serif" font-size="14" font-weight="700">FDA</text></svg>
+          </div>
+          <div class="cert-name">US FDA Registered</div>
+          <div class="cert-desc">21 CFR Part 820 compliant</div>
+        </div>
+        <div class="cert-card" id="cert-iso">
+          <div class="cert-icon">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><rect x="4" y="4" width="40" height="40" rx="6" fill="#0A1628"/><text x="24" y="26" text-anchor="middle" fill="#00AEEF" font-family="Inter,sans-serif" font-size="10" font-weight="700">ISO</text><text x="24" y="37" text-anchor="middle" fill="#F4F6F9" font-family="Inter,sans-serif" font-size="8">9001:2015</text></svg>
+          </div>
+          <div class="cert-name">ISO 9001:2015</div>
+          <div class="cert-desc">Quality Management System</div>
+        </div>
+        <div class="cert-card" id="cert-asme">
+          <div class="cert-icon">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><rect x="4" y="4" width="40" height="40" rx="6" fill="#0A1628"/><text x="24" y="32" text-anchor="middle" fill="#00AEEF" font-family="Inter,sans-serif" font-size="12" font-weight="700">ASME</text></svg>
+          </div>
+          <div class="cert-name">ASME Coded</div>
+          <div class="cert-desc">Pressure Vessel Standards</div>
+        </div>
+        <div class="cert-card" id="cert-ce">
+          <div class="cert-icon">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><rect x="4" y="4" width="40" height="40" rx="6" fill="#0A1628"/><text x="24" y="32" text-anchor="middle" fill="#00AEEF" font-family="Inter,sans-serif" font-size="16" font-weight="700">CE</text></svg>
+          </div>
+          <div class="cert-name">CE Marked</div>
+          <div class="cert-desc">European Conformity</div>
+        </div>
+        <div class="cert-card" id="cert-cpcb">
+          <div class="cert-icon">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><rect x="4" y="4" width="40" height="40" rx="6" fill="#0A1628"/><text x="24" y="26" text-anchor="middle" fill="#00AEEF" font-family="Inter,sans-serif" font-size="9" font-weight="700">CPCB</text><text x="24" y="37" text-anchor="middle" fill="#F4F6F9" font-family="Inter,sans-serif" font-size="7">Approved</text></svg>
+          </div>
+          <div class="cert-name">CPCB Approved</div>
+          <div class="cert-desc">Biomedical Waste Treatment</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ TESTIMONIALS ═══════ -->
+  <section class="testimonials section-pad" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Client Testimonials</span>
+        <h2 class="section-title">Words From Our Clients</h2>
+      </div>
+      <div class="testi-slider-outer">
+        <div class="testi-track" id="testiTrack">
+
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-quote">"Sun Sterifaab's autoclaves have been running flawlessly in our CSSD for over 5 years. The build quality and after-sales support are exceptional. We've now purchased 8 units across our hospital chain."</p>
+            <div class="testi-author">
+              <div class="testi-avatar" role="img" aria-label="Dr. R. Mehta">RM</div>
+              <div>
+                <div class="testi-name">Dr. Rajesh Mehta</div>
+                <div class="testi-company">Head of Sterile Services, Apollo Hospitals</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-quote">"We sourced ETO sterilizers for our pharma packaging line. The Parametric Release validation documents and IQ/OQ/PQ support provided by Sun Sterifaab made our FDA audit completely smooth."</p>
+            <div class="testi-author">
+              <div class="testi-avatar" role="img" aria-label="Ms. P. Shah">PS</div>
+              <div>
+                <div class="testi-name">Ms. Priya Shah</div>
+                <div class="testi-company">QA Manager, Zydus Lifesciences</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-quote">"The CPCB-approved biomedical waste autoclave from Sun Sterifaab solved our compliance issues overnight. Installation was done in 2 days and the team was highly professional."</p>
+            <div class="testi-author">
+              <div class="testi-avatar" role="img" aria-label="Mr. V. Reddy">VR</div>
+              <div>
+                <div class="testi-name">Mr. Venkat Reddy</div>
+                <div class="testi-company">Administrator, Government Medical College, Hyderabad</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="testi-dots" id="testiDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ CTA BANNER ═══════ -->
+  <section class="cta-banner" id="quote">
+    <div class="container cta-inner">
+      <div class="cta-text">
+        <h2 class="cta-title">Ready to Upgrade Your Sterilization Setup?</h2>
+        <p class="cta-sub">Get a customized quote, product brochure, or arrange a site demo — our team responds within 24 hours.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="#contact" class="btn btn-cyan btn-lg" id="cta-contact-btn">Contact Our Team</a>
+        <a href="tel:+917927656456" class="btn btn-outline-white btn-lg" id="cta-call-btn">📞 Call Us Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ CONTACT / QUOTE FORM ═══════ -->
+  <section class="contact section-pad" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get in Touch</span>
+        <h2 class="section-title">Request a Quote or Demo</h2>
+        <p class="section-desc">Fill in your requirements and our team will reach out within 24 business hours.</p>
+      </div>
+      <div class="contact-grid">
+        <form class="quote-form" id="quoteForm" novalidate>
+          <div class="form-group">
+            <label for="name" class="form-label">Full Name *</label>
+            <input type="text" id="name" name="name" class="form-input" placeholder="Dr. Rajesh Kumar" required autocomplete="name" />
+          </div>
+          <div class="form-group">
+            <label for="company" class="form-label">Company / Hospital *</label>
+            <input type="text" id="company" name="company" class="form-input" placeholder="ABC Hospital Pvt. Ltd." required />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone" class="form-label">Phone Number *</label>
+              <input type="tel" id="phone" name="phone" class="form-input" placeholder="+91 98765 43210" required autocomplete="tel" />
+            </div>
+            <div class="form-group">
+              <label for="email" class="form-label">Email Address *</label>
+              <input type="email" id="email" name="email" class="form-input" placeholder="rajesh@hospital.com" required autocomplete="email" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="product" class="form-label">Product of Interest</label>
+            <select id="product" name="product" class="form-input form-select">
+              <option value="">Select a product...</option>
+              <option>Autoclave / Steam Sterilizer</option>
+              <option>ETO Sterilizer</option>
+              <option>Washer Disinfector</option>
+              <option>Biomedical Waste Sterilizer</option>
+              <option>Ultrasonic Cleaner</option>
+              <option>Multiple Products / Custom Quote</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message" class="form-label">Requirements / Message</label>
+            <textarea id="message" name="message" class="form-input form-textarea" placeholder="Please describe your capacity, quantity, and any specific requirements..." rows="4"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg form-submit" id="submitQuoteBtn">Send Inquiry →</button>
+          <p class="form-note">By submitting, you agree to our privacy policy. We never share your data.</p>
+        </form>
+
+        <div class="contact-info">
+          <h3 class="contact-info-title">Get in Touch Directly</h3>
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <div class="contact-label">Registered Office</div>
+              <div class="contact-value">Sun Sterifaab Pvt. Ltd.,<br/>Ahmedabad, Gujarat — 380 015, India</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <div class="contact-label">Phone</div>
+              <a href="tel:+917927656456" class="contact-value contact-link">+91 79 2765 6456</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📧</div>
+            <div>
+              <div class="contact-label">Email</div>
+              <a href="mailto:info@sunsterifaab.com" class="contact-value contact-link">info@sunsterifaab.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🕒</div>
+            <div>
+              <div class="contact-label">Business Hours</div>
+              <div class="contact-value">Mon – Sat: 9:00 AM – 6:00 PM IST</div>
+            </div>
+          </div>
+          <div class="contact-social">
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener" class="social-btn" aria-label="LinkedIn">in</a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener" class="social-btn" aria-label="YouTube">▶</a>
+            <a href="https://wa.me/917927656456" target="_blank" rel="noopener" class="social-btn" aria-label="WhatsApp">📱</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ FOOTER ═══════ -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo footer-logo">
+            <img src="Logo/Sun_Sterifaab_Secondary%20Logo-01.png" alt="Sun Sterifaab" class="footer-logo-img">
+          </a>
+          <p class="footer-tagline">Precision sterilization engineering trusted by 3,000+ healthcare and pharma facilities across 120+ cities.</p>
+          <div class="footer-social">
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener" class="social-btn" aria-label="LinkedIn">in</a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener" class="social-btn" aria-label="YouTube">▶</a>
+            <a href="https://wa.me/917927656456" target="_blank" rel="noopener" class="social-btn" aria-label="WhatsApp">📱</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <button class="footer-col-toggle" aria-expanded="false">Quick Links <span class="toggle-icon">▾</span></button>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#industries">Industries</a></li>
+            <li><a href="#why-us">Why Us</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <button class="footer-col-toggle" aria-expanded="false">Products <span class="toggle-icon">▾</span></button>
+          <ul class="footer-links">
+            <li><a href="#products">Autoclaves</a></li>
+            <li><a href="#products">ETO Sterilizers</a></li>
+            <li><a href="#products">Washer Disinfectors</a></li>
+            <li><a href="#products">Biomedical Waste Sterilizers</a></li>
+            <li><a href="#products">Ultrasonic Cleaners</a></li>
+            <li><a href="#quote">Custom / OEM</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <button class="footer-col-toggle" aria-expanded="false">Contact <span class="toggle-icon">▾</span></button>
+          <ul class="footer-links">
+            <li><a href="tel:+917927656456">📞 +91 79 2765 6456</a></li>
+            <li><a href="mailto:info@sunsterifaab.com">✉ info@sunsterifaab.com</a></li>
+            <li><a href="https://www.sunsterifaab.com" target="_blank" rel="noopener">🌐 sunsterifaab.com</a></li>
+            <li><span>📍 Ahmedabad, Gujarat, India</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2024 Sun Sterifaab Pvt. Ltd. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════ FLOATING MOBILE CTA ═══════ -->
+  <a href="#quote" class="floating-cta" id="floatingCTA" aria-label="Request a Quote">
+    Request a Quote
+  </a>
+
+  <!-- ═══════ FORM SUCCESS TOAST ═══════ -->
+  <div class="toast" id="toast" role="alert" aria-live="polite">
+    <span>✅ Inquiry submitted! We'll contact you within 24 hours.</span>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
